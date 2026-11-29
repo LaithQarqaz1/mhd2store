@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://mhd2store.com/sitemap.xml
+Host: mhd2store.com
